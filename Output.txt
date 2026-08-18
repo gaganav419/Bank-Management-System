@@ -1,0 +1,19 @@
+Enter Bank Name: bank of baroda
+Enter User ID: 1345
+Enter User Name: Anu
+Enter Account Number: 25478393730
+Enter Account Type: savings
+Enter Opening Balance: 500
+Bank Name: null
+User Id : 1345
+User Name : Anu
+Account Number : 25478393730
+Account Type : savings
+ Current Balance : 500.0
+Bank Name: null
+User Name: Anu
+Account Number: 25478393730
+Account Type: savings
+ Balance: 500.0
+Enter Required Minimum Balance: 200
+Minimum balance is maintained.
