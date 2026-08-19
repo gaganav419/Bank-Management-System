@@ -41,14 +41,9 @@ public class Bank {
         }
         return res;
     }
-<<<<<<< Updated upstream
-
     }
     
 
 
     
 
-=======
-}
->>>>>>> Stashed changes
