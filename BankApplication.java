@@ -4,27 +4,27 @@ public class BankApplication {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        Scanner scan = new Scanner(System.in);
 
-        System.out.print("Enter Bank Name: ");
-        String bankName = scanner.nextLine();
+        // Receive account information
+        String bankName = scan.nextLine();
 
-        System.out.print("Enter User ID: ");
-        int userId = scanner.nextInt();
-        scanner.nextLine();
+        int userId = scan.nextInt();
+        scan.nextLine();
 
-        System.out.print("Enter User Name: ");
-        String userName = scanner.nextLine();
+        String userName = scan.nextLine();
 
-        System.out.print("Enter Account Number: ");
-        long accountNumber = scanner.nextLong();
-        scanner.nextLine();
+        long accountNumber = scan.nextLong();
+        scan.nextLine();
 
-        System.out.print("Enter Account Type: ");
-        String accountType = scanner.nextLine();
+        String accountType = scan.nextLine();
 
+<<<<<<< Updated upstream
         System.out.print("Enter Opening Balance: ");
         double openingBalance = scanner.nextDouble();
+=======
+        double openingBalance = scan.nextDouble();
+>>>>>>> Stashed changes
 
         Bank bank = new Bank(bankName, userId, userName,
                 accountNumber, accountType, openingBalance);
@@ -36,18 +36,26 @@ public class BankApplication {
         String accountSummary = bank.accountSummary();
         System.out.println(accountSummary);
 
+<<<<<<< Updated upstream
         scanner.nextLine();
         System.out.print("Enter Required Minimum Balance: ");
         double minimumBalance = scanner.nextDouble();
+=======
+        double minBalance = scan.nextDouble();
+>>>>>>> Stashed changes
 
-        boolean isMinimumBalanceMet = bank.hasMinimumBalance(minimumBalance);
+        boolean isMinBalanceMaintained = bank.hasMinimumBalance(minBalance);
 
-        if (isMinimumBalanceMet) {
+        if (isMinBalanceMaintained) {
             System.out.println("Minimum balance is maintained.");
         } else {
             System.out.println("Minimum balance is not maintained.");
         }
 
+<<<<<<< Updated upstream
         scanner.close();
+=======
+        scan.close();
+>>>>>>> Stashed changes
     }
 }
