@@ -59,9 +59,15 @@ public class Bank {
             return balance;
         }
 
-    }
-    
+        // ----- New: Account-Matching Method -----
+        boolean matchesAccountNumber(long searchAccountNumber){
+            return this.accountNumber == searchAccountNumber;
+        }
 
-
-    
-
+        // ----- New: Complete-Details Method -----
+        void displayCompleteDetails(){
+            displayBankDetails();
+            displayUserDetails();
+            displayAccountDetails();
+        }
+}
